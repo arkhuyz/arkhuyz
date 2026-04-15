@@ -1,24 +1,18 @@
-# 👋 Hi, I'm Arkhuy
+# 👋 Hi, I'm Arkhyuz
 
-💻 Beginner / Developer / Student
+💻 Beginner 
 🌍 From Kyrgyzstan
-🚀 Learning: Python, Git, Web
+🚀 Learning: Python
 
 ---
 
 ## 🛠 Tech Stack
 
 * 💡 Python
-* 🌐 HTML, CSS
-* ⚙️ Git & GitHub
+* ⚙️ Git
 
 ---
 
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=dark)
-
----
 
 ## 📫 Contact Me
 
